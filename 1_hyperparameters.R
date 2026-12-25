@@ -14,7 +14,7 @@ library(factoextra)
 start_time <- Sys.time()
 
 #Cargar los datos
-file_path <- "/Users/nacho/Desktop/Proyectos personales/Terminados/Clusterización Proyecto/Ligas Inglesas/EnglandTeamsStatsTodos.xlsx"
+file_path <- "data/team_stats.xlsx"
 df<- read_excel(file_path)
 
 # Función para crear nuevas métricas

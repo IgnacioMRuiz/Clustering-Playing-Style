@@ -9,7 +9,7 @@ library(plotly)
 
 # P1 Cargar los Datos
 
-file_path <- "/Users/nacho/Desktop/Proyectos personales/Clusterización Proyecto/Ligas Españolas/Spain Teams Stats.xlsx"
+file_path <- "data/team_stats.xlsx"
 df<- read_excel(file_path)
 
 

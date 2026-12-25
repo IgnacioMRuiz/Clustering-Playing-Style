@@ -25,8 +25,8 @@ df_cluster_means <- df %>%
     Dribbling = mean(Dribbling, na.rm = TRUE),
     LostBalls = mean(LostBalls, na.rm = TRUE),
     MatchTempo = mean(MatchTempo, na.rm = TRUE),
-    APPP = mean(LostBalls, na.rm = TRUE),
-    ClosingDown = mean(APPP, na.rm = TRUE),
+    APPP = mean(APPP, na.rm = TRUE),
+    ClosingDown = mean(ClosingDown, na.rm = TRUE),
     Fouling = mean(Fouling, na.rm = TRUE),
     PPDA = mean(PPDA, na.rm = TRUE),
     RecoveryHigh = mean(RecoveryHigh, na.rm = TRUE)
